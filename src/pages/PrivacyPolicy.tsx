@@ -13,7 +13,7 @@ const PrivacyPolicy: React.FC = () => {
         <Section>
           <SectionTitle>1. Introduction</SectionTitle>
           <Text>
-            At Daraz, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our mobile application (collectively, the "Platform").
+            At Daraz Deals, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our mobile application (collectively, the "Platform").
           </Text>
           <Text>
             Please read this Privacy Policy carefully. By accessing or using our Platform, you consent to the collection, use, and disclosure of your information as described in this Privacy Policy. If you do not agree with our policies and practices, do not use our Platform.
@@ -148,7 +148,7 @@ const PrivacyPolicy: React.FC = () => {
             If you have any questions or concerns about our Privacy Policy or our practices regarding your personal information, please contact us at:
           </Text>
           <ContactInfo>
-            <div>Email: privacy@daraz.pk</div>
+            <div>Use the form on our Contact page</div>
             <div>Address: 4th Floor, Liberty Tower, Main Boulevard Gulberg, Lahore, Pakistan</div>
             <div>Phone: +92-42-111-222-333</div>
           </ContactInfo>

@@ -13,10 +13,10 @@ const TermsConditions: React.FC = () => {
         <Section>
           <SectionTitle>1. Introduction</SectionTitle>
           <Text>
-            Welcome to Daraz! These Terms and Conditions govern your use of our website, mobile applications, and services (collectively, the "Platform"). By accessing or using our Platform, you agree to be bound by these Terms and Conditions and our Privacy Policy. If you do not agree to these terms, please do not use our Platform.
+            Welcome to Daraz Deals! These Terms and Conditions govern your use of our website, mobile applications, and services (collectively, the "Platform"). By accessing or using our Platform, you agree to be bound by these Terms and Conditions and our Privacy Policy. If you do not agree to these terms, please do not use our Platform.
           </Text>
           <Text>
-            Daraz is operated by Daraz Pakistan (Private) Limited. When we use terms like "Daraz," "we," "us," or "our," we're referring to Daraz Pakistan (Private) Limited and its affiliates.
+            Daraz Deals is an independent affiliate website built and operated by Abdullah Malik at Fluxwright. It is not affiliated with, endorsed by or operated by Daraz or Alibaba Group. When we use terms like "we," "us," or "our," we're referring to the Daraz Deals project. Purchases made through our links are completed on daraz.pk under Daraz's own terms.
           </Text>
         </Section>
 
@@ -86,21 +86,21 @@ const TermsConditions: React.FC = () => {
         <Section>
           <SectionTitle>8. Intellectual Property</SectionTitle>
           <Text>
-            All content on our Platform, including text, graphics, logos, button icons, images, audio clips, digital downloads, data compilations, and software, is the property of Daraz or its content suppliers and is protected by international copyright laws. The compilation of all content on our Platform is the exclusive property of Daraz and is protected by international copyright laws.
+            All content on our Platform, including text, graphics, logos, button icons, images, audio clips, digital downloads, data compilations, and software, is the property of Daraz Deals or its content suppliers and is protected by international copyright laws. The compilation of all content on our Platform is the exclusive property of Daraz Deals and is protected by international copyright laws.
           </Text>
         </Section>
 
         <Section>
           <SectionTitle>9. Limitation of Liability</SectionTitle>
           <Text>
-            To the fullest extent permitted by applicable law, Daraz shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or use, arising out of or in connection with your use of our Platform.
+            To the fullest extent permitted by applicable law, Daraz Deals shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or use, arising out of or in connection with your use of our Platform.
           </Text>
         </Section>
 
         <Section>
           <SectionTitle>10. Indemnification</SectionTitle>
           <Text>
-            You agree to indemnify, defend, and hold harmless Daraz, its officers, directors, employees, agents, and affiliates from and against any and all claims, liabilities, damages, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising from your use of our Platform, your violation of these Terms and Conditions, or your violation of any rights of another.
+            You agree to indemnify, defend, and hold harmless Daraz Deals, its officers, directors, employees, agents, and affiliates from and against any and all claims, liabilities, damages, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising from your use of our Platform, your violation of these Terms and Conditions, or your violation of any rights of another.
           </Text>
         </Section>
 
@@ -121,7 +121,7 @@ const TermsConditions: React.FC = () => {
         <Section>
           <SectionTitle>13. Contact Information</SectionTitle>
           <Text>
-            If you have any questions about these Terms and Conditions, please contact us at support@daraz.pk or through our Customer Service channels.
+            If you have any questions about these Terms and Conditions, please contact us through the Contact page.
           </Text>
         </Section>
       </Content>

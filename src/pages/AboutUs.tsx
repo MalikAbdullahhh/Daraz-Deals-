@@ -1,124 +1,53 @@
 import React from 'react';
 import styled from 'styled-components';
-import { FaUsers, FaCertificate, FaHandshake, FaGlobe } from 'react-icons/fa';
+import { FaTags, FaExternalLinkAlt, FaUserShield, FaCode } from 'react-icons/fa';
+import SEO from '../seo/site.json';
+
+const VALUES = [
+  { icon: <FaTags />, title: 'Curated deals', text: 'Products are picked by hand and grouped by category, with discounts and flash deals highlighted.' },
+  { icon: <FaExternalLinkAlt />, title: 'Buy on Daraz', text: 'Every “Buy on Daraz” button opens the product on daraz.pk through an affiliate link. Orders, payment and delivery happen on Daraz.' },
+  { icon: <FaUserShield />, title: 'Admin panel', text: 'A login-protected admin panel manages products, categories, reviews and each product’s affiliate URL.' },
+  { icon: <FaCode />, title: 'Open source', text: 'React, TypeScript and styled-components on the frontend; an Express and MongoDB API on the backend.' },
+];
 
 const AboutUs: React.FC = () => {
   return (
     <Container>
       <PageHeader>
         <HeaderTitle>About Daraz Deals</HeaderTitle>
-        <HeaderText>Pakistan's Leading Online Marketplace</HeaderText>
+        <HeaderText>An independent Daraz affiliate deals website</HeaderText>
       </PageHeader>
 
       <Content>
         <Section>
-          <SectionTitle>Our Story</SectionTitle>
-          <Text>
-            Founded in 2015, Daraz has grown from a small e-commerce startup to Pakistan's leading online marketplace, connecting millions of shoppers with thousands of sellers across the country. Today, Daraz is part of the Alibaba Group, benefiting from the expertise and resources of one of the world's largest e-commerce companies.
-          </Text>
-          <Text>
-            What started with a team of 10 people has now grown to over 3,000 employees working across Pakistan, Bangladesh, Sri Lanka, Nepal, and Myanmar. Despite our growth, our mission remains the same: to make online shopping accessible, affordable, and enjoyable for everyone.
-          </Text>
+          <SectionTitle>What this site is</SectionTitle>
+          <Text>{SEO.intro}</Text>
+          <Text>{SEO.disclaimer}</Text>
         </Section>
 
         <Grid>
-          <GridItem>
-            <ValueIcon>
-              <FaUsers />
-            </ValueIcon>
-            <ValueTitle>Customer First</ValueTitle>
-            <ValueText>
-              We put our customers at the center of everything we do, continually innovating to enhance their shopping experience and meet their evolving needs.
-            </ValueText>
-          </GridItem>
-
-          <GridItem>
-            <ValueIcon>
-              <FaCertificate />
-            </ValueIcon>
-            <ValueTitle>Excellence</ValueTitle>
-            <ValueText>
-              We strive for excellence in all aspects of our business, from the quality of products on our platform to the service we provide to our customers and partners.
-            </ValueText>
-          </GridItem>
-
-          <GridItem>
-            <ValueIcon>
-              <FaHandshake />
-            </ValueIcon>
-            <ValueTitle>Collaboration</ValueTitle>
-            <ValueText>
-              We believe in the power of collaboration and work closely with our sellers, partners, and employees to create a thriving e-commerce ecosystem.
-            </ValueText>
-          </GridItem>
-
-          <GridItem>
-            <ValueIcon>
-              <FaGlobe />
-            </ValueIcon>
-            <ValueTitle>Innovation</ValueTitle>
-            <ValueText>
-              We continuously innovate to stay ahead of the curve and provide cutting-edge solutions to meet the challenges of the e-commerce industry.
-            </ValueText>
-          </GridItem>
+          {VALUES.map((v) => (
+            <GridItem key={v.title}>
+              <ValueIcon>{v.icon}</ValueIcon>
+              <ValueTitle>{v.title}</ValueTitle>
+              <ValueText>{v.text}</ValueText>
+            </GridItem>
+          ))}
         </Grid>
 
         <Section>
-          <SectionTitle>Our Vision</SectionTitle>
+          <SectionTitle>How affiliate links work</SectionTitle>
           <Text>
-            At Daraz, our vision is to be the leading e-commerce platform in South Asia, empowering local businesses to reach a wider audience while providing customers with a seamless and enjoyable shopping experience. We aim to push the boundaries of what's possible in e-commerce, leveraging technology to create innovative solutions that benefit all our stakeholders.
-          </Text>
-        </Section>
-
-        <ImageSection>
-          <Image src="/daraz-team.jpg" alt="Daraz Team" />
-        </ImageSection>
-
-        <Section>
-          <SectionTitle>Empowering Local Entrepreneurs</SectionTitle>
-          <Text>
-            Daraz is committed to supporting and empowering local entrepreneurs and businesses. Through our platform, we provide small and medium enterprises with the tools, resources, and exposure they need to reach a wider customer base and grow their businesses. We offer training programs, marketing support, and logistics solutions to help our sellers succeed in the competitive e-commerce landscape.
-          </Text>
-          <Text>
-            Our Daraz University initiative has trained over 10,000 sellers, equipping them with the knowledge and skills needed to thrive in the digital economy. We're proud to contribute to the economic development of the regions we serve by creating opportunities for entrepreneurship and job creation.
-          </Text>
-        </Section>
-
-        <StatsSection>
-          <StatItem>
-            <StatNumber>10M+</StatNumber>
-            <StatText>Active Customers</StatText>
-          </StatItem>
-          <StatItem>
-            <StatNumber>100K+</StatNumber>
-            <StatText>Sellers</StatText>
-          </StatItem>
-          <StatItem>
-            <StatNumber>25M+</StatNumber>
-            <StatText>Products</StatText>
-          </StatItem>
-          <StatItem>
-            <StatNumber>5</StatNumber>
-            <StatText>Countries</StatText>
-          </StatItem>
-        </StatsSection>
-
-        <Section>
-          <SectionTitle>Community Impact</SectionTitle>
-          <Text>
-            Beyond business, we're dedicated to making a positive impact in the communities we serve. Through our CSR initiatives, we support education, environmental sustainability, and disaster relief efforts. During the COVID-19 pandemic, we worked with government agencies and NGOs to deliver essential supplies to those in need and supported small businesses affected by the crisis.
-          </Text>
-          <Text>
-            We believe that business can be a force for good, and we're committed to operating in a way that benefits not just our customers and partners, but also society at large.
+            Each product on Daraz Deals stores a link from the Daraz affiliate programme. When you click “Buy on Daraz”, the product opens on Daraz, and a qualifying purchase can earn this site a commission at no extra cost to you. Prices and stock shown here can change — the price on Daraz is the one that applies.
           </Text>
         </Section>
 
         <JoinSection>
-          <JoinTitle>Join Our Team</JoinTitle>
+          <JoinTitle>Who built it</JoinTitle>
           <JoinText>
-            We're always looking for talented individuals to join our team. If you're passionate about e-commerce and want to be part of a dynamic and diverse company that's transforming the way people shop in South Asia, check out our careers page.
+            Daraz Deals was designed and built by Abdullah Malik at Fluxwright, a digital studio for AI, web and mobile products. The full source code is on GitHub.
           </JoinText>
-          <JoinButton href="/careers">View Career Opportunities</JoinButton>
+          <JoinButton href={SEO.repo} target="_blank" rel="noopener noreferrer">View the source code</JoinButton>
         </JoinSection>
       </Content>
     </Container>

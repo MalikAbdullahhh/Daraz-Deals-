@@ -51,10 +51,10 @@ const ContactUs: React.FC = () => {
               <InfoIcon>
                 <FaMapMarkerAlt />
               </InfoIcon>
-              <InfoTitle>Office Address</InfoTitle>
+              <InfoTitle>Who runs this site</InfoTitle>
               <InfoText>
-                Daraz Pakistan, 4th Floor, Liberty Tower, <br />
-                Main Boulevard Gulberg, Lahore, Pakistan
+                An independent project by Abdullah Malik <br />
+                at Fluxwright, Pakistan
               </InfoText>
             </InfoCard>
 
@@ -62,9 +62,9 @@ const ContactUs: React.FC = () => {
               <InfoIcon>
                 <FaPhone />
               </InfoIcon>
-              <InfoTitle>Phone Support</InfoTitle>
-              <InfoText>+92-42-111-222-333</InfoText>
-              <InfoSubText>Mon-Sat, 9am to 6pm</InfoSubText>
+              <InfoTitle>Orders on Daraz</InfoTitle>
+              <InfoText>Contact Daraz customer care</InfoText>
+              <InfoSubText>Orders, payments and returns are handled on daraz.pk</InfoSubText>
             </InfoCard>
 
             <InfoCard>
@@ -72,8 +72,8 @@ const ContactUs: React.FC = () => {
                 <FaEnvelope />
               </InfoIcon>
               <InfoTitle>Email</InfoTitle>
-              <InfoText>support@daraz.pk</InfoText>
-              <InfoSubText>We reply within 24 hours</InfoSubText>
+              <InfoText>Use the form below</InfoText>
+              <InfoSubText>For questions about this website or a deal</InfoSubText>
             </InfoCard>
 
             <InfoCard>
@@ -147,18 +147,6 @@ const ContactUs: React.FC = () => {
         </FormSection>
       </Content>
       
-      <MapSection>
-        <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3427.1202150842517!2d74.3372699!3d31.515689999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391904b3ab6414c7%3A0xf70c8bca5b97a304!2sLiberty%20Tower%2C%20Gulberg%20III%2C%20Lahore%2C%20Pakistan!5e0!3m2!1sen!2s!4v1658395694288!5m2!1sen!2s" 
-          width="100%" 
-          height="450" 
-          style={{ border: 0 }}
-          allowFullScreen={true} 
-          loading="lazy" 
-          referrerPolicy="no-referrer-when-downgrade"
-          title="Daraz Office Location"
-        />
-      </MapSection>
     </Container>
   );
 };

@@ -8,6 +8,8 @@ import { Category } from '../types/category';
 import ProductCard from '../components/ProductCard';
 import Carousel from '../components/Carousel';
 import Spinner from '../components/Spinner';
+import SeoFaq from '../components/SeoFaq';
+import SEO from '../seo/site.json';
 import { FaTruck, FaShieldAlt, FaCreditCard, FaHeadset, FaArrowRight } from 'react-icons/fa';
 
 const HomePage: React.FC = () => {
@@ -116,6 +118,11 @@ const HomePage: React.FC = () => {
       </HeroSection>
 
       <Container>
+        <IntroBlock>
+          <IntroTitle>{SEO.pages['/'].h1}</IntroTitle>
+          <IntroText>{SEO.pages['/'].lead} Daraz Deals is an independent affiliate site — not affiliated with Daraz.</IntroText>
+        </IntroBlock>
+
         <FeaturesStrip>
           <FeatureItem>
             <FeatureIcon>
@@ -240,6 +247,8 @@ const HomePage: React.FC = () => {
           )
         ))}
         
+        <SeoFaq />
+
         <SubscribeSection>
           <SubscribeContainer>
             <SubscribeContent>
@@ -267,6 +276,30 @@ const Container = styled.div`
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 ${props => props.theme.spacing.md};
+`;
+
+const IntroBlock = styled.section`
+  margin: 0 0 24px;
+  text-align: center;
+`;
+
+const IntroTitle = styled.h1`
+  font-size: 28px;
+  font-weight: 700;
+  color: ${props => props.theme.colors.text};
+  margin-bottom: 8px;
+
+  @media (max-width: ${props => props.theme.breakpoints.sm}) {
+    font-size: 22px;
+  }
+`;
+
+const IntroText = styled.p`
+  font-size: 15px;
+  color: ${props => props.theme.colors.lightText};
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.6;
 `;
 
 const HeroSection = styled.section`

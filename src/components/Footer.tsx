@@ -61,6 +61,8 @@ const Footer: React.FC = () => {
       <Copyright>
         <Container>
           <p>&copy; {new Date().getFullYear()} Daraz Deals. All Rights Reserved.</p>
+          <p className="footer-note">Independent affiliate project — not affiliated with, endorsed by or operated by Daraz or Alibaba Group. Purchases happen on daraz.pk.</p>
+          <p className="footer-note">Built by <a href="https://abdullahmalik.work" target="_blank" rel="noopener">Abdullah Malik</a> at <a href="https://www.fluxwright.co" target="_blank" rel="noopener">Fluxwright</a> · <a href="https://github.com/MalikAbdullahhh/Daraz-Deals-" target="_blank" rel="noopener noreferrer">Source code</a></p>
         </Container>
       </Copyright>
     </FooterContainer>
@@ -161,6 +163,16 @@ const Copyright = styled.div`
   p {
     font-size: 14px;
     color: rgba(255, 255, 255, 0.8);
+  }
+
+  p.footer-note {
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  a {
+    color: white;
+    text-decoration: underline;
   }
 `;
 

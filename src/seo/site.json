@@ -1,0 +1,92 @@
+{
+  "site": "https://daraz-deals.fluxwright.co",
+  "name": "Daraz Deals — Affiliate Deals Website",
+  "shortName": "Daraz Deals",
+  "repo": "https://github.com/MalikAbdullahhh/Daraz-Deals-",
+  "repoName": "Daraz-Deals-",
+  "languages": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "themeColor": "#f85606",
+  "ogAlt": "Daraz Deals affiliate deals website home page with categories and a deals carousel",
+  "disclaimer": "Daraz Deals is an independent affiliate and portfolio project. It is not affiliated with, endorsed by or operated by Daraz or Alibaba Group; “Daraz” is a trademark of its owner. Purchases happen on daraz.pk.",
+  "intro": "Daraz Deals is a Daraz affiliate deals website built by Abdullah Malik at Fluxwright. It lists hand-picked products by category, highlights flash deals and discounts, and sends shoppers to the product on Daraz through an affiliate link. An admin panel manages products, categories, reviews and affiliate URLs. Built with React, TypeScript, styled-components, Express and MongoDB.",
+  "features": [
+    "Product catalogue with categories: electronics, fashion, home & living, beauty & health, sports & outdoors",
+    "Flash deals page and discount badges on reduced products",
+    "“Buy on Daraz” button that opens each product’s affiliate link",
+    "Search, category filtering and product detail pages with features and reviews",
+    "Admin panel (login-protected) to add and edit products, categories, reviews and affiliate URLs",
+    "Express + MongoDB REST API, with localStorage and sample-data fallbacks when the API is unreachable"
+  ],
+  "faqTitle": "Daraz Deals FAQ",
+  "faq": [
+    [
+      "What is Daraz Deals?",
+      "Daraz Deals is an affiliate deals website for Daraz products, built by Abdullah Malik at Fluxwright. It curates products by category and flash deal, and each “Buy on Daraz” button opens the product on Daraz through an affiliate link."
+    ],
+    [
+      "Is Daraz Deals the official Daraz website?",
+      "No. Daraz Deals is an independent affiliate and portfolio project. It is not affiliated with, endorsed by or operated by Daraz or Alibaba Group. Orders, payments, delivery and returns are all handled by Daraz on daraz.pk."
+    ],
+    [
+      "How does a Daraz affiliate website work?",
+      "Each product stores an affiliate URL from the Daraz affiliate programme. When a visitor clicks “Buy on Daraz”, the link opens the product on Daraz, and a qualifying purchase can earn the site owner a commission at no extra cost to the buyer."
+    ],
+    [
+      "How are products and deals added?",
+      "Through a login-protected admin panel: add or edit a product’s name, images, price, discount, category, features and affiliate URL, and manage categories and reviews. Data is stored through an Express and MongoDB API."
+    ],
+    [
+      "What tech stack is this Daraz clone built with?",
+      "React 18 with TypeScript, styled-components, React Router and React Slick on the frontend, and a Node.js Express API with MongoDB (Mongoose). Both run on Cloudflare Workers."
+    ],
+    [
+      "Is the source code available?",
+      "Yes. The full source code is public on GitHub at MalikAbdullahhh/Daraz-Deals-, so you can study or adapt it as a Daraz clone or affiliate website starter."
+    ]
+  ],
+  "pages": {
+    "/": {
+      "title": "Daraz Deals — Daraz Affiliate Website (React + Express)",
+      "description": "Daraz affiliate deals website: curated products by category, flash deals and “Buy on Daraz” affiliate links, with an admin panel. Not affiliated with Daraz.",
+      "h1": "Daraz affiliate deals, picked by category",
+      "lead": "Browse hand-picked Daraz products by category and flash deal, then buy them on Daraz through the affiliate link.",
+      "nav": "Home",
+      "priority": "1.0"
+    },
+    "/categories": {
+      "title": "All Categories · Daraz Deals",
+      "description": "Browse every Daraz Deals category — electronics, fashion, home & living, beauty & health, sports & outdoors — and open deals on Daraz via affiliate links.",
+      "h1": "All categories",
+      "lead": "Every product category on Daraz Deals, from electronics and fashion to home, beauty and sports.",
+      "nav": "Categories",
+      "priority": "0.8"
+    },
+    "/category/deals": {
+      "title": "Flash Deals & Discounts · Daraz Deals",
+      "description": "Flash deals and discounted products picked from Daraz — see the saving and open each deal on Daraz through its affiliate link. Not affiliated with Daraz.",
+      "h1": "Flash deals",
+      "lead": "Discounted products picked from Daraz, with the saving shown on each card.",
+      "nav": "Flash deals",
+      "priority": "0.8"
+    },
+    "/about-us": {
+      "title": "About Daraz Deals — Independent Affiliate Project",
+      "description": "About Daraz Deals: an independent Daraz affiliate deals website and portfolio project by Abdullah Malik at Fluxwright, built with React, Express and MongoDB.",
+      "h1": "About Daraz Deals",
+      "lead": "An independent affiliate deals website for Daraz products, and an open-source portfolio project.",
+      "nav": "About",
+      "priority": "0.6"
+    },
+    "/contact-us": {
+      "title": "Contact · Daraz Deals",
+      "description": "Contact the Daraz Deals project about the website, deals or collaborations. For orders placed on Daraz, contact Daraz customer care directly.",
+      "h1": "Contact us",
+      "lead": "Questions about this website, a deal or a collaboration? Send a message.",
+      "nav": "Contact",
+      "priority": "0.4"
+    }
+  }
+}

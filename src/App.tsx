@@ -5,6 +5,7 @@ import { AuthProvider } from './contexts/AuthContext';
 import ProtectedRoute from './components/ProtectedRoute';
 import GlobalStyle from './components/GlobalStyle';
 import theme from './theme';
+import { useSeoMeta } from './seo/useSeoMeta';
 
 // Public pages
 import HomePage from './pages/HomePage';
@@ -31,6 +32,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 
 const App: React.FC = () => {
+  useSeoMeta();
   return (
     <ThemeProvider theme={theme}>
       <AuthProvider>

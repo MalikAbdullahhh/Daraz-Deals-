@@ -1,0 +1,22 @@
+# Daraz Deals — Daraz Affiliate Deals Website
+
+> Daraz Deals is an independent Daraz affiliate deals website built by Abdullah Malik at Fluxwright with React, TypeScript, Express and MongoDB. It curates products by category and flash deal and links to Daraz through affiliate links. It is not affiliated with, endorsed by or operated by Daraz or Alibaba Group.
+
+- What it does: lists hand-picked products (electronics, fashion, home & living, beauty & health, sports & outdoors), highlights flash deals and discounts, and each "Buy on Daraz" button opens the product on daraz.pk via an affiliate link. Orders, payments, delivery and returns are handled by Daraz.
+- Admin panel: login-protected; add/edit products (name, images, price, discount, category, features, affiliate URL), categories and reviews.
+- Stack: React 18 + TypeScript, styled-components, React Router, React Slick; Node.js Express API with MongoDB (Mongoose); deployed on Cloudflare Workers. Falls back to localStorage and sample data when the API is unreachable.
+- Source code: https://github.com/MalikAbdullahhh/Daraz-Deals-
+- Related project: Daraz Deals Storefront (https://daraz-deals-storefront.fluxwright.co) is a separate, frontend-only React + Tailwind catalogue of Daraz products by the same author.
+
+## Pages
+
+- [Home](https://daraz-deals.fluxwright.co/): categories, new arrivals, featured products, hot deals, FAQ
+- [All categories](https://daraz-deals.fluxwright.co/categories)
+- [Flash deals](https://daraz-deals.fluxwright.co/category/deals)
+- [About Daraz Deals](https://daraz-deals.fluxwright.co/about-us): what the site is and how affiliate links work
+- [Contact](https://daraz-deals.fluxwright.co/contact-us)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work) — full-stack and AI developer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/)).
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web and mobile apps.
